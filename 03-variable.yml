@@ -1,9 +1,10 @@
 - name: Variables from inventory file
-  hosts: all
+  hosts: sample
   tasks:
-    - name: Print Variable
+    - name: Print Variables
       ansible.builtin.debug:
-       msg: "Host var - {{ url_host }} , Group Var - {{ url_group }}"
+        msg: Host Var - {{ url_host }} , Group Var - {{ url_group }}
+
 
 - name: Play variables
   hosts: all
@@ -16,7 +17,7 @@
       debug:
         msg: Play Var - {{ url_play }} - Play file var - {{ url_file }}
 
-- name: Role variable
+- name: Role variables
   hosts: all
   roles:
     - demo
