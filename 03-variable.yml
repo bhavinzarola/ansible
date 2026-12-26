@@ -21,3 +21,18 @@
   hosts: all
   roles:
     - demo
+- name: Task variable
+  hosts: all
+  tasks:
+    - name: Print Variable
+      ansible.builtin.debug:
+        msg: Task var - {{ url_task }}
+      vars:
+        url_task: task.example.com
+
+- name: Variable from CLI
+  hosts: all
+  tasks:
+    - name: Print variable
+      ansible.builtin.debug:
+        msg: CLI var {{ url_cli }}
