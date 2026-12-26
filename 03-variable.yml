@@ -15,3 +15,8 @@
     - name: Print Variable
       debug:
         msg: Play Var - {{ url_play }} - Play file var - {{ url_file }}
+
+- name: Role variable
+  hosts: all
+  roles:
+    - demo
