@@ -1,0 +1,11 @@
+- name: Register variablr
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Run Command
+      ansible.builtin.shell: df -h
+      register: out
+
+    - name: Print out
+      debug:
+        msg: "{{ out }}"
