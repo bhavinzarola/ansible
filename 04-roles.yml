@@ -1,0 +1,4 @@
+- name: Role
+  hosts: all
+  roles:
+    - demo1

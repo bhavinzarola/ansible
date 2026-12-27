@@ -1,0 +1,7 @@
+- name: Print test
+  debug:
+    msg: Hello test
+
+- name: Print world
+  debug:
+    msg: Hello world

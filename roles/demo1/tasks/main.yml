@@ -1,0 +1,9 @@
+- name: Import task
+  ansible.buildin.import_tasks: test.yml
+
+- name: set var
+  set_fact:
+    task_name: test
+
+- name: Include task
+  ansible.buildin.include_tasks: "{{ task_name }}.yml"
