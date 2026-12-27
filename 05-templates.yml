@@ -13,16 +13,16 @@
         src: url.txt
         dest: /tmp/turl.txt
 
-    - name: Template nginx
+    - name: template nginx
       ansible.builtin.template:
         src: nginx.conf
         dest: /tmp/nginx.conf
       vars:
         app_names:
-          - user
-          - cart
-          - shipping
-          - payment
-          - ratings
           - orders
+          - ratings
+          - payment
+          - shipping
+          - cart
+          - user
           - catalogue
